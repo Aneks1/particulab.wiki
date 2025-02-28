@@ -1,16 +1,12 @@
-## interface FadeOptions
+# interface FadeOptions
 
 ## Properties
 
 - duration : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 The transition duration in seconds.
 
-***
-
 - opacity? : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 For `fadeIn`, the starting opacity for the particle. For `fadeOut`, the target opacity for the particle.
-
-***
 
 - scaleFactor? : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 For `fadeIn`, the starting scale factor for the particle. For `fadeOut`, the target scale factor for the particle.
