@@ -20,13 +20,13 @@ The array of possible colors a particle can take.
 
 ***
 
-#### fadeIn? : [FadeOptions](../options/FadeOptions.md#interface-fadeoptions)
+#### fadeIn? : [FadeOptions](./FadeOptions)
 
 Options for a fade in transition.
 
 ***
 
-#### fadeOut? : [FadeOptions](../options/FadeOptions.md#interface-fadeoptions)
+#### fadeOut? : [FadeOptions](./FadeOptions)
 
 Options for a fade out transtion.
 
