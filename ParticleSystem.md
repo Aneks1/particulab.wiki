@@ -1,0 +1,69 @@
+# class ParticleSystem
+
+## Constructors
+
+#### constructor(canvas: HTMLCanvasElement, options: [ParticleSystemOptions](../options/ParticleSystemOptions.md#interface-particle-system-options))
+
+***
+
+## Properties
+
+#### amount : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+
+The number of particles rendered by the system.
+
+***
+
+#### colors : ([RGBA](RGBA.md#class-rgba) | [HEX](../structures/HEX.md#class-hex))[]
+
+***
+
+#### life : [interval](../types.md#type-interval)
+
+***
+
+#### opacity : [interval](../types.md#type-interval)
+
+***
+
+#### particles : [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), [Particle](Particle.md#class-particle)&gt;
+
+***
+
+#### size : [interval](../types.md#type-interval)
+
+***
+
+#### shapes : [shapes](../types.md#type-shapes)[]
+
+***
+
+#### speed : [vectorInterval](../types.md#type-vectorinterval)
+
+***
+
+#### fadeIn? : [FadeOptions](../options/FadeOptions.md#interface-fadeoptions)
+
+***
+
+#### fadeOut? : [FadeOptions](../options/FadeOptions.md#interface-fadeoptions)
+
+***
+
+## Methods
+
+#### init() : void
+
+Starts the particle system rendering process.
+
+***
+
+#### stop() : void
+
+Stops the particle system update process. Previously rendered particles will still show on screen.
+
+***
+
+#### clear() : void
+
+Removes all particles on screen.
