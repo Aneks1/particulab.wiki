@@ -2,7 +2,7 @@
 
 ## Properties
 
-- duration : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+#### duration : [number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 
 The transition duration in seconds.
 
