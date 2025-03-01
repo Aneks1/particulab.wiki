@@ -2,7 +2,7 @@
 
 ## Constructors
 
-#### constructor(canvas: HTMLCanvasElement, options: [ParticleSystemOptions](./ParticleSystemOptions#interface-particle-system-options))
+#### constructor(canvas: HTMLCanvasElement, options: [ParticleSystemOptions](./ParticleSystemOptions))
 
 ***
 
